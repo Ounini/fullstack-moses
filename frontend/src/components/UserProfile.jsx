@@ -15,9 +15,12 @@ function UserPrfoile() {
   useEffect(() => {
     const fetchUser = async () => {
       try {
-        const res = await axios.get("http://localhost:2468/users/user", {
-          headers: { Authorization: `Bearer ${token} ` },
-        });
+        const res = await axios.get(
+          "https://fullstack-moses.onrender.com/users/user",
+          {
+            headers: { Authorization: `Bearer ${token} ` },
+          },
+        );
         console.log(res.data);
         setUser(res.data.user);
         setLoading(false);
@@ -31,9 +34,12 @@ function UserPrfoile() {
 
   const deleteUser = async () => {
     try {
-      await axios.delete("http://localhost:2468/users/user/delete", {
-        headers: { Authorization: `Bearer ${token}` },
-      });
+      await axios.delete(
+        "https://fullstack-moses.onrender.com/users/user/delete",
+        {
+          headers: { Authorization: `Bearer ${token}` },
+        },
+      );
       setMessage("User deleted");
       setTimeout(() => {
         navigate("/users");

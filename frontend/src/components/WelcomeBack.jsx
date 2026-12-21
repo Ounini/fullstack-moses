@@ -14,11 +14,14 @@ function WelcomeBack() {
       e.preventDefault();
       if (email === "") return setError("Email is required");
       if (password === "") return setError("Password is required");
-      const res = await axios.post("http://localhost:2468/users/login", {
-        name,
-        email,
-        password,
-      });
+      const res = await axios.post(
+        "https://fullstack-moses.onrender.com/users/login",
+        {
+          name,
+          email,
+          password,
+        },
+      );
       localStorage.setItem("token", res.data);
       navigate("/user");
       setEmail("");
