@@ -3,7 +3,7 @@ import "./App.css";
 // import hero from "./assets/hero.png";
 import Counter from "./components/Counter";
 import WelcomeBack from "./components/WelcomeBack";
-import Page404 from "./components/page404";
+import Page404 from "./components/Page404";
 import UserPrfoile from "./components/UserProfile";
 import Navbar from "./components/Navbar";
 import SignUp from "./components/SignUp";
